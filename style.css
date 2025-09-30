@@ -1,0 +1,30 @@
+/* すべての要素に共通のリセット設定 */
+* {
+    margin: 0; /* 余白をリセット */
+    padding: 0; /* パディングをリセット */
+    box-sizing: border-box; /* ボックスサイズにborderとpaddingを含める */
+}
+
+/* canvas要素（ゲーム画面）のスタイル設定 */
+#canvas1 {
+    border: 5px solid black; /* 黒い枠線を5pxで表示 */
+    position: absolute; /* 画面の中央に配置するために絶対位置指定 */
+    top: 50%; /* 上端を画面の50%の位置に */
+    left: 50%; /* 左端を画面の50%の位置に */
+    transform: translate(-50%, -50%); /* 自身の幅・高さの半分だけずらして完全に中央に配置 */
+    max-width: 100%; /* ウィンドウサイズに応じて最大幅を制限 */
+    max-height: 100%; /* ウィンドウサイズに応じて最大高さを制限 */
+}
+
+/* ゲームで使う画像は画面に表示しない（JavaScriptからのみ利用） */
+#player, 
+#layer1, 
+#layer2, 
+#layer3, 
+#layer4, 
+#layer5, 
+#enemy_fly, 
+#enemy_plant, 
+#enemy_spider_big {
+    display: none; /* 画面上には表示しない（非表示） */
+}
